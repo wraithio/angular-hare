@@ -1,1 +1,11 @@
-<p>header works!</p>
+<!-- You can think of track like the .map's key -->
+@for(post of posts; track post.id) {
+    <h1>{{ post.title }}</h1>
+    <p>{{ post.id }}</p>
+    <h3>{{ post.body }}</h3>
+    <hr>
+}
+
+@empty {
+    <p>No posts</p>
+}
