@@ -11,7 +11,7 @@ import { PostService } from '../services/header';
 
 export class Header implements OnInit {
   private postService = inject(PostService); // 1
-  posts: any = [];
+  posts: any = []; //2
 
   ngOnInit(): void {
     this.loadPosts(); // 7

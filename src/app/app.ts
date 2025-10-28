@@ -9,6 +9,6 @@ import { Header } from "./header/header";
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = 'Angular Intro';
+  protected readonly title = 'SPLITTER';
   // protected readonly title = signal('angular-hare');
 }

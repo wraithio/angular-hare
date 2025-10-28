@@ -1,5 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
 .hello {
-    font-size: 5rem;
-    color: grey;
+    font-size: 3rem;
+    text-align: center;
+    letter-spacing: 1rem;
+    color:teal;
+    
 }
